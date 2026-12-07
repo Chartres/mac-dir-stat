@@ -1,0 +1,11 @@
+# Weekly PRs for the actions and reusable workflows this repo uses, including the shared
+# flywheel gate (Chartres/flywheel-ci, pinned @v1): a new major (v2) arrives as a PR whose CI
+# runs the new gate first. 7-day cooldown so a hijacked release is caught before it lands.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }
+    cooldown: { default-days: 7 }
+    groups:
+      actions: { patterns: ["*"] }
