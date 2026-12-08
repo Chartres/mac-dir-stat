@@ -13,6 +13,10 @@ Taste rules that apply to every flywheel product live in the hub: `flywheel/docs
 cargo build --release        # binary at target/release/mac-dir-stat
 ```
 
+## Personas
+`docs/PERSONAS.md` holds the persona journeys and maps each to its tests and shots. A feature is
+buildable only when it names the persona journey it serves and the step it improves.
+
 ## Test (TDD required; persona-journey test per primary journey)
 ```bash
 cargo check                  # typecheck
