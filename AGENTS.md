@@ -49,12 +49,12 @@ git tag vX.Y.Z && git push origin vX.Y.Z   # triggers .github/workflows/release.
 The tag must be `v` + the `version` in `Cargo.toml`; the workflow fails before building otherwise.
 The workflow builds the universal `.app` (`scripts/bundle.sh`), makes the DMG (`scripts/dmg.sh`),
 signs + notarizes (`scripts/notarize.sh`), publishes the release, and bumps the Homebrew cask at
-`Chartres/homebrew-mac-dir-stat` (tap clone at `~/my-git/homebrew-mac-dir-stat`, `Casks/mac-dir-stat.rb`).
+`letokruh/homebrew-mac-dir-stat` (tap clone at `~/my-git/homebrew-mac-dir-stat`, `Casks/mac-dir-stat.rb`).
 Repo secrets the workflow reads (all set as of 2026-10-17):
 - signing: `MACOS_CERT_P12_BASE64`, `MACOS_CERT_PASSWORD`
 - notarization: `MACOS_NOTARY_APPLE_ID`, `MACOS_NOTARY_PASSWORD`, `MACOS_NOTARY_TEAM_ID`
 - cask bump: `HOMEBREW_TAP_DEPLOY_KEY`, the private half of a write deploy key on
-  `Chartres/homebrew-mac-dir-stat` (rotation steps in `docs/GROWTH.md`)
+  `letokruh/homebrew-mac-dir-stat` (rotation steps in `docs/GROWTH.md`)
 - analytics bake: `FLYWHEEL_SUPABASE_URL`, `FLYWHEEL_SUPABASE_KEY`
 
 The `APPLE_*` secrets in the repo are not read by any workflow. Missing signing/tap secrets degrade

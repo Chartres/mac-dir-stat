@@ -7,7 +7,7 @@
   "track": "community",
   "template": "cli-homebrew",
   "stack": "Rust + egui/eframe",
-  "deploy_target": "Homebrew cask (Chartres/homebrew-mac-dir-stat) + GitHub Releases DMG",
+  "deploy_target": "Homebrew cask (letokruh/homebrew-mac-dir-stat) + GitHub Releases DMG",
   "stage": "growing",
   "stage_entered": "2026-06-19",
   "stage_confidence": "confirmed",

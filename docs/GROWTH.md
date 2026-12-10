@@ -84,12 +84,12 @@ stops before building.
 The cask bump needs one more secret. Up to v0.5.1 `HOMEBREW_TAP_TOKEN` was never
 set, so the workflow skipped the bump and the cask was edited by hand. From
 v0.6.0 the workflow pushes to the tap with a write deploy key on
-`Chartres/homebrew-mac-dir-stat`, whose private half is the
+`letokruh/homebrew-mac-dir-stat`, whose private half is the
 `HOMEBREW_TAP_DEPLOY_KEY` secret (set 2026-10-17). To rotate it:
 
 ```sh
 ssh-keygen -t ed25519 -N '' -C mac-dir-stat-release -f tap_key
-gh repo deploy-key add tap_key.pub -R Chartres/homebrew-mac-dir-stat --allow-write -t mac-dir-stat-release
+gh repo deploy-key add tap_key.pub -R letokruh/homebrew-mac-dir-stat --allow-write -t mac-dir-stat-release
 gh secret set HOMEBREW_TAP_DEPLOY_KEY -R Chartres/mac-dir-stat < tap_key && rm tap_key tap_key.pub
 ```
 
