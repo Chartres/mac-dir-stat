@@ -103,14 +103,14 @@ jobs:
       - name: Update Homebrew tap
         if: startsWith(github.ref, 'refs/tags/v')
         env:
-          # Write deploy key on Chartres/homebrew-mac-dir-stat; private half in this secret.
+          # Write deploy key on letokruh/homebrew-mac-dir-stat; private half in this secret.
           TAP_DEPLOY_KEY: ${{ secrets.HOMEBREW_TAP_DEPLOY_KEY }}
         run: |
           if [ -z "$TAP_DEPLOY_KEY" ]; then
             echo "::warning::HOMEBREW_TAP_DEPLOY_KEY secret not set — skipping cask update."
             echo "One-time setup:"
             echo "  ssh-keygen -t ed25519 -N '' -C mac-dir-stat-release -f tap_key"
-            echo "  gh repo deploy-key add tap_key.pub -R Chartres/homebrew-mac-dir-stat --allow-write -t mac-dir-stat-release"
+            echo "  gh repo deploy-key add tap_key.pub -R letokruh/homebrew-mac-dir-stat --allow-write -t mac-dir-stat-release"
             echo "  gh secret set HOMEBREW_TAP_DEPLOY_KEY -R Chartres/mac-dir-stat < tap_key && rm tap_key tap_key.pub"
             exit 0
           fi

@@ -60,7 +60,7 @@ Usage SQL (read-only, flywheel-core, run 2026-11-18): the 60-day row dump from
   Conversion bytes from 0.5.1 are overstated.
 - **D9** Repo traffic, 14 days to 2026-11-18: 18 views / 16 uniques; referrers
   chartres.github.io 4, mac-dir-stat.pages.dev 3, Bing 1. No inbound from any list or forum.
-- **D10** Homebrew: the cask lives in the personal tap `Chartres/homebrew-mac-dir-stat`, which
+- **D10** Homebrew: the cask lives in the personal tap `letokruh/homebrew-mac-dir-stat`, which
   has no install analytics. `formulae.brew.sh/api/cask/mac-dir-stat.json` does not exist.
 - **D11** Peer Homebrew installs, 30d / 365d (formulae.brew.sh, 2026-11-18): dust 5,988 /
   36,633 · ncdu 2,350 / 36,356 · GrandPerspective 1,354 / 14,596 · DaisyDisk 494 / 8,302 ·
